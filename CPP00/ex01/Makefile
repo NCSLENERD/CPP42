@@ -11,7 +11,7 @@ all: $(NAME)
 $(NAME): $(OBJS)
 	$(CXX) $(CXXFLAGS) $(OBJS) -o $(NAME)
 
-%.o: %.cpp
+%.o: %.cpp PhoneBook.hpp Contact.hpp
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 clean:
