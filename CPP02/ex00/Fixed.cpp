@@ -23,12 +23,12 @@ Fixed::Fixed(const Fixed &other)
 Fixed& Fixed::operator=(const Fixed &other)
 {
 	std::cout << "Copy assignment operator called" <<  std::endl;
-	
+	this->fixed_number = other.getRawBits();
+	return *this;
 }
 
-//Méthodes 
-int Fixed::getRawBits( void ) const
-{
+//Méthodes
+int Fixed::getRawBits( void ) const {
 	std::cout << "getRawBits member function called" << std::endl;
 	return fixed_number;
 }

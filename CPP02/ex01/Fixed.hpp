@@ -6,7 +6,9 @@ class Fixed
 	public:
 		Fixed();//Constructor default
 		Fixed(const Fixed &other);// copy constructor
-		Fixed &operator=(const Fixed &other);// affectation
+		Fixed& operator=(const Fixed &other);// affectation
+		Fixed(const int nb);
+		Fixed(const float nb)
 		~Fixed();//Destructor
 		int getRawBits( void ) const;
 		void setRawBits( int const raw );
@@ -15,4 +17,4 @@ class Fixed
 		static const int  bits = 8;
 };
 
-#endif
+#endif	
