@@ -53,6 +53,7 @@ int main()
 	eric.guardGate();
 	eric.takeDamage(100);
 	eric.attack("Nicolas");
+	eric.beRepaired(1);
 
 	return 0;
 }
