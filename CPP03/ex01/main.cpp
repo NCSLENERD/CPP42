@@ -13,7 +13,7 @@ int main()
 	ScavTrap bob("Bob");
 	ScavTrap eric;
 	ScavTrap ben;
-	
+
 	/*Nicolas.attack("Jailma");
 	Jailma.takeDamage(5);
 	Jailma.beRepaired(4000000000);
@@ -52,6 +52,7 @@ int main()
 	eric.beRepaired(1);
 	eric.guardGate();
 	eric.takeDamage(100);
+	eric.attack("Nicolas");
 
 	return 0;
 }
