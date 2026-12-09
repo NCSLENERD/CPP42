@@ -50,10 +50,10 @@ int main()
 	std::cout << cat4.getBrain().getIdea(0) << std::endl;
 
 	Dog dog1;
+	dog1.getBrain().addIdea(10,"Je m'appel dog1");
 	Dog dog2(dog1);
 	Dog dog3(dog1);
 
-	dog1.getBrain().addIdea(10,"Je m'appel dog1");
 	dog2.getBrain().addIdea(10,"Moi je m'appel dog2"); 
 	dog3.getBrain().addIdea(10,"Et Moi je m'appel dog3"); 
 
