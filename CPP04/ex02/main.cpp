@@ -61,5 +61,10 @@ int main()
 	std::cout << dog2.getBrain().getIdea(10) << std::endl;
 	std::cout << dog3.getBrain().getIdea(10) << std::endl;
 
+	//Ne doit pas compiler
+	/*Animal a;
+	Animal a = Animal();
+	Animal* a = new Animal();*/
+
 	return 0;
 }
